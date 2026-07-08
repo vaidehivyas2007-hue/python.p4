@@ -365,7 +365,7 @@ MIT License — Free to use, modify, and distribute with attribution.
 
 <div align="center">
 
-### Your Name
+### vaidehi vyas
 
 > *"Every function starts with a single purpose — just like every program starts with a single line."*
 
